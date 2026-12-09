@@ -2,6 +2,10 @@
 
 Versions follow the rules in [AGENTS.md](AGENTS.md#versioning). The current version lives in `.claude-plugin/plugin.json`.
 
+## 1.5.0
+
+- Added `hc`: runs coding agents and programs in herdr-core terminals and sends messages between them, including agents in other panes, tabs, and spaces. It loads the manual from the installed `hc` binary, so the commands always match the version on your machine.
+
 ## 1.4.0
 
 - Added `harden-vps`: locks down a Linux server so only your own devices can reach it, or checks one you already have. It sets up a key-only admin user, turns off root and password logins, puts the server behind Tailscale and a firewall, and turns on nightly security updates. It stops for a human check before each step that could lock you out.

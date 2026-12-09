@@ -72,6 +72,16 @@ Then it works through the gaps in a safe order. It creates an admin user with yo
 
 ---
 
+## `hc`
+
+**Try saying:** "Tell the agent in the other pane to fix the failing tests"
+
+**You:** *"Have Codex fix the failing tests in a separate terminal while you keep working on the docs."*
+
+**hc:** Loads the manual from the `hc` binary on your machine, so the commands match your installed version. It starts Codex in a new herdr-core terminal with the task, keeps working on the docs, then waits on that terminal, reads its output, and reports back. It closes the terminal when the work is done.
+
+---
+
 ## `meeting-prep`
 
 **Try saying:** "Prep me for my meeting with Dana"
