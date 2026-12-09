@@ -22,7 +22,7 @@ A skill is a short instruction file that teaches an AI agent how to do one kind 
 | [deathby-slides](skills/deathby-slides/) | Builds and improves presentation slides so the audience remembers the talk: one message per slide, short phrases in... |
 | [distill-video](skills/distill-video/) | Turns a video, podcast, interview, lecture, talk, or tutorial into a short set of notes on what mattered: the main... |
 | [harden-vps](skills/harden-vps/) | Locks down a Linux server (VPS) so only your own devices can reach it, or checks one you already have. It sets up a... |
-| [hc](skills/hc/) | Run programs and coding agents in persistent herdr-core terminals with `hc`. Use when running inside herdr-core... |
+| [hc](skills/hc/) | Runs coding agents and programs in herdr-core terminals with `hc`, and sends messages between them. Use when the user... |
 | [meeting-prep](skills/meeting-prep/) | Prepares you for an upcoming meeting. It finds the meeting on your calendar, sees who will be there, and reads your... |
 | [new-skills-repo](skills/new-skills-repo/) | Builds a new public GitHub repo that shares a pack of agent skills, with install steps and a README. Use when you say... |
 | [read-social](skills/read-social/) | Reads a social media post from its link and returns the same structured result for every site: author, date, text,... |

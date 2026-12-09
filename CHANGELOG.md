@@ -4,7 +4,7 @@ Versions follow the rules in [AGENTS.md](AGENTS.md#versioning). The current vers
 
 ## 1.5.0
 
-- Added `hc`: runs programs and coding agents in persistent herdr-core terminals. It loads the manual from the installed `hc` binary, so the commands always match the version on your machine.
+- Added `hc`: runs coding agents and programs in herdr-core terminals and sends messages between them, including agents in other panes, tabs, and spaces. It loads the manual from the installed `hc` binary, so the commands always match the version on your machine.
 
 ## 1.4.0
 

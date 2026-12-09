@@ -74,7 +74,7 @@ Then it works through the gaps in a safe order. It creates an admin user with yo
 
 ## `hc`
 
-**Try saying:** "Run the test suite in another terminal with hc"
+**Try saying:** "Tell the agent in the other pane to fix the failing tests"
 
 **You:** *"Have Codex fix the failing tests in a separate terminal while you keep working on the docs."*
 
