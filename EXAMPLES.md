@@ -72,6 +72,30 @@ Then it works through the gaps in a safe order. It creates an admin user with yo
 
 ---
 
+## `known-methods`
+
+**Try saying:** "What known methods apply here?"
+
+**You:** *"I'm building a skills marketplace with star ratings, install counts, and a weekly trending list. What known methods apply?"*
+
+**known-methods:** Breaks the product into problems in plain words, finds the field that already studied each one, checks each method against a source, and saves a ranked report:
+
+```
+## Top findings
+1. Sorting by average stars puts a 5-star skill with one vote on top
+   → Bayesian average or Wilson score lower bound (Verified)
+2. A trending list built on raw weekly installs always favors the
+   biggest skills → time-decayed ranking (Verified)
+
+## Traps that apply
+- Goodhart's law: once authors learn what puts a skill on the
+  trending list, they will chase that number.
+```
+
+Ask about one problem, like "how do I tell if my AI grader agrees with people?", and it answers in chat with the method's name, the best fit for your data, when it breaks, and a source.
+
+---
+
 ## `meeting-prep`
 
 **Try saying:** "Prep me for my meeting with Dana"
