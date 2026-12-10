@@ -2,6 +2,10 @@
 
 Versions follow the rules in [AGENTS.md](AGENTS.md#versioning). The current version lives in `.claude-plugin/plugin.json`.
 
+## 1.5.0
+
+- Added `known-methods`: finds the known formulas, statistical methods, and models that already solve a problem in your product, feature, data, or decision, even when you don't know what they are called. It breaks the work into problems in plain words, matches each to the field that studied it, checks each method against a source, and ranks the top five by how much they would change. It also flags places you are reinventing something and traps like Goodhart's law. Ask about one problem and it answers in chat.
+
 ## 1.4.0
 
 - Added `harden-vps`: locks down a Linux server so only your own devices can reach it, or checks one you already have. It sets up a key-only admin user, turns off root and password logins, puts the server behind Tailscale and a firewall, and turns on nightly security updates. It stops for a human check before each step that could lock you out.
